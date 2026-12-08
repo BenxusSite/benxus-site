@@ -1,4 +1,4 @@
-# Benxus Group — sito istituzionale (v3.1, 11 novembre 2026)
+# Benxus Group — sito istituzionale (v3.3, 8 dicembre 2026)
 
 Sito statico: nessuna build, nessuna dipendenza esterna, nessun cookie. Si pubblica così com'è su GitHub Pages.
 
@@ -50,6 +50,13 @@ Dopo 1–2 minuti il sito è online. Ricarica con `Cmd/Ctrl + Shift + R`.
 - Il pulsante luna/sole in alto a destra cambia tema, e il tema resta uguale cambiando pagina
 - `https://benxus.ai/.well-known/security.txt` si apre (se dà 404, la cartella nascosta non è stata caricata)
 - Incolla il link in WhatsApp: deve comparire la nuova anteprima nera con il logo. WhatsApp e LinkedIn tengono in memoria la vecchia anteprima per qualche giorno; su LinkedIn puoi forzarla con il Post Inspector.
+
+## Farsi trovare su Google e Bing
+
+1. Vai su https://search.google.com/search-console → **Aggiungi proprietà** → scegli **Dominio** e scrivi `benxus.ai`.
+2. Google ti dà un record **TXT** (inizia con `google-site-verification=`): aggiungilo nel DNS del dominio (stesso pannello dove ci sono i record A di GitHub), poi premi **Verifica**. Può servire qualche ora.
+3. Nel menu **Sitemap** inserisci `sitemap.xml` e invia.
+4. Su https://www.bing.com/webmasters scegli **Importa da Google Search Console**: Bing copia tutto da solo.
 
 ## Se il sito non risponde (segnalazione BNX-001)
 

@@ -682,3 +682,12 @@ body.menu-open .to-top{opacity:0;pointer-events:none}
 .mail-alt .mono{color:var(--muted-2);margin-right:4px}
 .mail-alt .btn{min-height:44px}
 .hero .sub strong{color:var(--ink);font-weight:700}
+
+/* v3.2 — aree di tocco di almeno 44 px anche per le sigle IT/EN e il pulsante Contatti del menu */
+.lang-sw{padding:0;height:44px}
+.lang-sw > *{height:44px;min-width:44px}
+.nav .btn.sm{min-height:44px}
+@media(max-width:374px){.lang-sw > *{min-width:44px;padding:0 4px}.tools{gap:0}.wordmark{height:18px}}
+
+/* v3.3: i satelliti in orbita non toccano il badge su mobile */
+@media(max-width:900px){.hero-art{margin-bottom:30px}}
